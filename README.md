@@ -1,7 +1,7 @@
-# Achieving the global quantum Fisher information by sequential adaptive measurements
+# Achieving the global quantum Fisher information with causal adaptive measurements
 
 Code and data for F. J. Headley and A. Cabot, "Achieving the Global Quantum
-Fisher Information by Sequential Adaptive Measurements".
+Fisher Information with Causal Adaptive Measurements".
 
 A driven qubit, H = Δ|e⟩⟨e| + (Ω/2)σ_x, decays at rate γ into two-level bins that
 are measured one after another. The code estimates Ω and compares photon counting,

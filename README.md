@@ -43,3 +43,7 @@ Each takes about 5 to 20 minutes on a laptop.
 
 Results are in units γ = Ω = 1. In the data files `leak` is the readout loss
 4 Var(β^S) and `ceiling` is the global QFI.
+
+## License
+
+MIT, see `LICENSE`.

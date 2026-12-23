@@ -1,7 +1,6 @@
-# Achieving the global quantum Fisher information with causal adaptive measurements
+# Lossless Sequential Readout of Quantum Sensors
 
-Code and data for F. J. Headley and A. Cabot, "Achieving the Global Quantum
-Fisher Information with Causal Adaptive Measurements".
+Code and data for F. J. Headley and A. Cabot, "Lossless Sequential Readout of Quantum Sensors".
 
 A driven qubit, H = Δ|e⟩⟨e| + (Ω/2)σ_x, decays at rate γ into two-level bins that
 are measured one after another. The code estimates Ω and compares photon counting,
